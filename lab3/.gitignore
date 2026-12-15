@@ -1,0 +1,8 @@
+__pycache__/
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+terraform/build/
+emulator/.env

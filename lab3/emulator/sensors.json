@@ -1,0 +1,6 @@
+[
+  {"sensor_id": "temp-01", "sensor_type": "temperature", "interval_ms": 100, "location": {"lat": 49.8355, "lon": 24.0144}},
+  {"sensor_id": "hum-01", "sensor_type": "humidity", "interval_ms": 70, "location": {"lat": 49.8361, "lon": 24.0129}},
+  {"sensor_id": "light-01", "sensor_type": "light", "interval_ms": 40, "location": {"lat": 49.8349, "lon": 24.0118}},
+  {"sensor_id": "cam-01", "sensor_type": "camera", "interval_ms": 15000, "location": {"lat": 49.8352, "lon": 24.0137}}
+]
